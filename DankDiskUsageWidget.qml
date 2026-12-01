@@ -498,6 +498,7 @@ PluginComponent {
         }
 
         important.sort(function(a, b) { return a.priority - b.priority })
+import qs.DCommon.Widgets
         root.importantMounts = important
 
         var poolList = []
@@ -914,7 +915,7 @@ PluginComponent {
         Row {
             spacing: Theme.spacingS
 
-            DankIcon {
+            DIcon {
                 name: "hard_drive"
                 size: Theme.fontSizeLarge
                 color: root.usageColor(root.primaryUsagePercent)
@@ -935,7 +936,7 @@ PluginComponent {
         Column {
             spacing: 1
 
-            DankIcon {
+            DIcon {
                 name: "hard_drive"
                 size: Theme.fontSizeLarge
                 color: root.usageColor(root.primaryUsagePercent)
@@ -975,7 +976,7 @@ PluginComponent {
                     maximumLineCount: 1
                 }
 
-                DankActionButton {
+                DActionButton {
                     id: diskRefresh
                     buttonSize: 28
                     iconName: "refresh"
@@ -1032,7 +1033,7 @@ PluginComponent {
                                     anchors.verticalCenter: parent.verticalCenter
                                     spacing: Theme.spacingXS
 
-                                    DankIcon {
+                                    DIcon {
                                         name: modelData.fstype === "zfs" ? "database" : "hard_drive"
                                         size: Theme.fontSizeSmall
                                         color: Theme.surfaceVariantText
@@ -1150,7 +1151,7 @@ PluginComponent {
                                     anchors.verticalCenter: parent.verticalCenter
                                     spacing: Theme.spacingS
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "database"
                                         size: Theme.fontSizeMedium
                                         color: Theme.primary
@@ -1189,7 +1190,7 @@ PluginComponent {
                                         maximumLineCount: 1
                                     }
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "chevron_right"
                                         size: Theme.fontSizeMedium
                                         color: Theme.surfaceVariantText
@@ -1335,7 +1336,7 @@ PluginComponent {
                                         anchors.verticalCenter: parent.verticalCenter
                                         spacing: Theme.spacingXS
 
-                                        DankIcon {
+                                        DIcon {
                                             name: "hard_drive"
                                             size: Theme.fontSizeSmall
                                             color: Theme.primary
@@ -1379,7 +1380,7 @@ PluginComponent {
                                         maximumLineCount: 1
                                     }
 
-                                    DankIcon {
+                                    DIcon {
                                         id: btrfsChevron
                                         name: "chevron_right"
                                         size: Theme.fontSizeMedium
@@ -1750,7 +1751,7 @@ PluginComponent {
                         maximumLineCount: 1
                     }
 
-                    DankActionButton {
+                    DActionButton {
                         id: nixStoreScan
                         buttonSize: 24
                         iconName: "refresh"

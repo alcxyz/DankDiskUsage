@@ -3,6 +3,7 @@
   "name": "Disk Usage",
   "description": "Monitor disk, ZFS pool, and Nix store usage with visual indicators",
   "version": "0.4.1",
+  "requires_dms": ">=2.0.0",
   "author": "alcxyz",
   "icon": "hard_drive",
   "component": "./DankDiskUsageWidget.qml",
