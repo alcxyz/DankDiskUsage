@@ -1,6 +1,7 @@
 import QtQuick
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 StyledRect {
     id: card
@@ -62,7 +63,7 @@ StyledRect {
                 anchors.verticalCenter: parent.verticalCenter
             }
 
-            DankIcon {
+            DIcon {
                 id: chevron
                 name: "chevron_right"
                 size: Theme.fontSizeMedium
