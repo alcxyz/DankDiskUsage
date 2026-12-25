@@ -4,6 +4,7 @@ import Quickshell.Io
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -498,7 +499,6 @@ PluginComponent {
         }
 
         important.sort(function(a, b) { return a.priority - b.priority })
-import qs.DCommon.Widgets
         root.importantMounts = important
 
         var poolList = []
