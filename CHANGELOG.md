@@ -6,6 +6,10 @@ as its GitHub release notes.
 
 ## [Unreleased]
 
+### Changed
+
+- The plugin now uses the current shell widgets, so DMS no longer logs deprecation errors for it. This needs DMS 2.0 or later; on DMS 1.x, stay on 0.4.1.
+
 ## [0.4.1] - 2026-10-01
 
 - Automatically invoke the cached Nix helper when enabled, with a shared 15-minute refresh guard; switching to a new system still refreshes its closure promptly. The systemd timer stays optional for updates while DMS is not running.
