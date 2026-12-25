@@ -2,7 +2,7 @@
 
 ## Development setup
 
-Prerequisites: [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) >= 1.4.0
+Prerequisites: [Dux Shell (DMS)](https://github.com/duxlabs-dev/dux-shell) >= 2.0.0
 
 ```bash
 git clone https://github.com/alcxyz/DankDiskUsage.git
@@ -12,7 +12,8 @@ cd DankDiskUsage
 For development, symlink the plugin into the DMS plugins directory:
 
 ```bash
-ln -s "$(pwd)" ~/.config/DankMaterialShell/plugins/DankDiskUsage
+mkdir -p ~/.config/dms/plugins
+ln -s "$(pwd)" ~/.config/dms/plugins/DankDiskUsage
 ```
 
 Reload after changes:

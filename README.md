@@ -1,6 +1,10 @@
 # DankDiskUsage
 
-A bar widget plugin for [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) that monitors disk, ZFS pool, and Nix store usage with smart mount classification and expandable detail.
+A bar widget plugin for [Dux Shell (DMS, formerly DankMaterialShell)](https://github.com/duxlabs-dev/dux-shell) that monitors disk, ZFS pool, and Nix store usage with smart mount classification and expandable detail.
+
+Requires DMS 2.0 or newer. On DMS 1.x use
+[0.4.1](https://github.com/alcxyz/DankDiskUsage/releases/tag/v0.4.1), the last version that
+supports it.
 
 ![Screenshot](docs/screenshot.png)
 
@@ -70,7 +74,7 @@ programs.dank-material-shell.plugins.dankDiskUsage = {
 
 ### Manual
 
-Copy the plugin directory to `~/.config/DankMaterialShell/plugins/DankDiskUsage/`.
+Copy the plugin directory to `~/.config/dms/plugins/DankDiskUsage/`.
 For an identifiable development build, stage `dist/dev` first and copy
 `dist/dev/share/dms-plugins/DankDiskUsage/` instead of the raw checkout.
 

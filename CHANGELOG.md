@@ -8,6 +8,10 @@ as its GitHub release notes.
 
 ### Changed
 
+- **Requires DMS 2.0 or newer.** The plugin now uses the widgets that replaced the deprecated ones ([#31](https://github.com/alcxyz/DankDiskUsage/pull/31) by bbedward) and will not load on DMS 1.x. If you are still on 1.x, stay on [0.4.1](https://github.com/alcxyz/DankDiskUsage/releases/tag/v0.4.1) and do not update the plugin: the DMS 1.x plugin manager always installs the newest version.
+
+### Changed
+
 - The plugin now uses the current shell widgets, so DMS no longer logs deprecation errors for it. This needs DMS 2.0 or later; on DMS 1.x, stay on 0.4.1.
 
 ## [0.4.1] - 2026-10-01
